@@ -1,0 +1,8 @@
+import {promises as fs} from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const root=path.resolve(process.env.ARCHIVE_DIR||'archive-data'),cmd=process.argv[2]||'help';
+const read=async()=>JSON.parse(await fs.readFile(path.join(root,'index.json'),'utf8'));
+if(cmd==='export'){const rows=await read();const out=process.argv[3]||`archive-metadata-${new Date().toISOString().slice(0,10)}.json`;await fs.writeFile(out,JSON.stringify({exportedAt:new Date().toISOString(),records:rows},null,2));console.log(`Exported ${rows.length} records to ${out}`)}
+else if(cmd==='manifest'){const rows=await read();const out=process.argv[3]||'MANIFEST-SHA256.txt';await fs.writeFile(out,rows.map(r=>`${r.sha256}  objects/${r.id}  ${r.filename}`).join('\n')+'\n');console.log(`Wrote ${rows.length} checksums to ${out}`)}
+else if(cmd==='verify'){const rows=await read();let bad=0;for(const r of rows){try{const h=crypto.createHash('sha256');for await(const c of (await import('node:fs')).createReadStream(path.join(root,'objects',r.id)))h.update(c);const sum=h.digest('hex');if(sum!==r.sha256){console.error(`CORRUPT ${r.id} ${r.filename}`);bad++}}catch{console.error(`MISSING ${r.id} ${r.filename}`);bad++}}console.log(`Verified ${rows.length} records; ${bad} failures.`);process.exitCode=bad?1:0}
+else if(cmd==='inventory'){const rows=await read();console.log(JSON.stringify({count:rows.length,totalBytes:rows.reduce((n,r)=>n+r.fileSize,0),byCategory:Object.fromEntries([...new Set(rows.map(r=>r.category))].map(c=>[c,rows.filter(r=>r.category===c).length]))},null,2))}
+else console.log('Usage: node scripts/archive.mjs <export|manifest|verify|inventory> [output-file]');
