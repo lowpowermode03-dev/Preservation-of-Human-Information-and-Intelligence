@@ -1,4 +1,4 @@
-# Preservation-of-Human-Information-and-Intelligence-
+# Preservation-of-Human-Information-and-Intelligence
 
 ## GitHub-backed Human Info storage
 
