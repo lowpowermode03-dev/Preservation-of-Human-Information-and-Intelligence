@@ -1,0 +1,1032 @@
+{
+  "title": "The Founding Records",
+  "published": "2026-12-20",
+  "language": "en",
+  "count": 20,
+  "documents": [
+    {
+      "id": "founding-record",
+      "title": "The Founding Record",
+      "number": 1,
+      "category": "Origins",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "right-to-remember",
+        "succession-letter",
+        "creator-is-temporary",
+        "preservation-charter"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "200084a23a14e7f754915d5392dbcc5f00c92ca0657a05a4d5af70e61013af8a",
+          "filename": "founding-record.md"
+        }
+      ],
+      "sha256": "200084a23a14e7f754915d5392dbcc5f00c92ca0657a05a4d5af70e61013af8a",
+      "filename": "founding-record.md",
+      "wordCount": 595,
+      "editions": [
+        {
+          "id": "founding-record",
+          "title": "The Founding Record",
+          "number": 1,
+          "category": "Origins",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "right-to-remember",
+            "succession-letter",
+            "creator-is-temporary",
+            "preservation-charter"
+          ],
+          "sha256": "200084a23a14e7f754915d5392dbcc5f00c92ca0657a05a4d5af70e61013af8a",
+          "filename": "founding-record.md",
+          "wordCount": 595
+        }
+      ]
+    },
+    {
+      "id": "open-letter-to-governments",
+      "title": "An Open Letter to Governments and Public Institutions",
+      "number": 2,
+      "category": "Institutional correspondence",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "right-to-remember",
+        "classified-records-and-public-interest",
+        "invitation-to-preservation-institutions",
+        "future-governments"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "9bcc2e29bd3e3813a925eddb6626fca0d7c73bbf4007055bbc35467dcf5bf719",
+          "filename": "open-letter-to-governments.md"
+        }
+      ],
+      "sha256": "9bcc2e29bd3e3813a925eddb6626fca0d7c73bbf4007055bbc35467dcf5bf719",
+      "filename": "open-letter-to-governments.md",
+      "wordCount": 510,
+      "editions": [
+        {
+          "id": "open-letter-to-governments",
+          "title": "An Open Letter to Governments and Public Institutions",
+          "number": 2,
+          "category": "Institutional correspondence",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "right-to-remember",
+            "classified-records-and-public-interest",
+            "invitation-to-preservation-institutions",
+            "future-governments"
+          ],
+          "sha256": "9bcc2e29bd3e3813a925eddb6626fca0d7c73bbf4007055bbc35467dcf5bf719",
+          "filename": "open-letter-to-governments.md",
+          "wordCount": 510
+        }
+      ]
+    },
+    {
+      "id": "right-to-remember",
+      "title": "The Right to Remember",
+      "number": 3,
+      "category": "Historical transparency",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "classified-records-and-public-interest",
+        "open-letter-to-governments",
+        "future-governments",
+        "responsible-public-distribution"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "d8e74f8f6f3cd56e277fea0804b80a66c039b7b91100e7964dd993609de219c8",
+          "filename": "right-to-remember.md"
+        }
+      ],
+      "sha256": "d8e74f8f6f3cd56e277fea0804b80a66c039b7b91100e7964dd993609de219c8",
+      "filename": "right-to-remember.md",
+      "wordCount": 501,
+      "editions": [
+        {
+          "id": "right-to-remember",
+          "title": "The Right to Remember",
+          "number": 3,
+          "category": "Historical transparency",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "classified-records-and-public-interest",
+            "open-letter-to-governments",
+            "future-governments",
+            "responsible-public-distribution"
+          ],
+          "sha256": "d8e74f8f6f3cd56e277fea0804b80a66c039b7b91100e7964dd993609de219c8",
+          "filename": "right-to-remember.md",
+          "wordCount": 501
+        }
+      ]
+    },
+    {
+      "id": "classified-records-and-public-interest",
+      "title": "Classified Records, Historical Memory and Public Interest",
+      "number": 4,
+      "category": "Historical transparency",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "right-to-remember",
+        "responsible-public-distribution",
+        "open-letter-to-governments",
+        "future-governments"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "af1360586f75c2e8b4436224753b61b02ab32d57d530fb903e4ae309112128de",
+          "filename": "classified-records-and-public-interest.md"
+        }
+      ],
+      "sha256": "af1360586f75c2e8b4436224753b61b02ab32d57d530fb903e4ae309112128de",
+      "filename": "classified-records-and-public-interest.md",
+      "wordCount": 419,
+      "editions": [
+        {
+          "id": "classified-records-and-public-interest",
+          "title": "Classified Records, Historical Memory and Public Interest",
+          "number": 4,
+          "category": "Historical transparency",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "right-to-remember",
+            "responsible-public-distribution",
+            "open-letter-to-governments",
+            "future-governments"
+          ],
+          "sha256": "af1360586f75c2e8b4436224753b61b02ab32d57d530fb903e4ae309112128de",
+          "filename": "classified-records-and-public-interest.md",
+          "wordCount": 419
+        }
+      ]
+    },
+    {
+      "id": "message-to-the-future",
+      "title": "To the People of the Future",
+      "number": 5,
+      "category": "Future generations",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "founding-record",
+        "succession-letter",
+        "next-generation-archivists",
+        "everyone-is-part-of-history"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "fe5f659554a0f7fd0122c07235aa9de8ce19997f7f97a01cd3871303ae151b26",
+          "filename": "message-to-the-future.md"
+        }
+      ],
+      "sha256": "fe5f659554a0f7fd0122c07235aa9de8ce19997f7f97a01cd3871303ae151b26",
+      "filename": "message-to-the-future.md",
+      "wordCount": 391,
+      "editions": [
+        {
+          "id": "message-to-the-future",
+          "title": "To the People of the Future",
+          "number": 5,
+          "category": "Future generations",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "founding-record",
+            "succession-letter",
+            "next-generation-archivists",
+            "everyone-is-part-of-history"
+          ],
+          "sha256": "fe5f659554a0f7fd0122c07235aa9de8ce19997f7f97a01cd3871303ae151b26",
+          "filename": "message-to-the-future.md",
+          "wordCount": 391
+        }
+      ]
+    },
+    {
+      "id": "succession-letter",
+      "title": "The Succession Letter",
+      "number": 6,
+      "category": "Governance and continuity",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "creator-is-temporary",
+        "if-the-archive-fails",
+        "archive-is-not-its-host",
+        "preservation-charter"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "216a10716314fc8c6bfb4a461b29b1d4e227716aaab59c8056c57bd25995b7ed",
+          "filename": "succession-letter.md"
+        }
+      ],
+      "sha256": "216a10716314fc8c6bfb4a461b29b1d4e227716aaab59c8056c57bd25995b7ed",
+      "filename": "succession-letter.md",
+      "wordCount": 537,
+      "editions": [
+        {
+          "id": "succession-letter",
+          "title": "The Succession Letter",
+          "number": 6,
+          "category": "Governance and continuity",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "creator-is-temporary",
+            "if-the-archive-fails",
+            "archive-is-not-its-host",
+            "preservation-charter"
+          ],
+          "sha256": "216a10716314fc8c6bfb4a461b29b1d4e227716aaab59c8056c57bd25995b7ed",
+          "filename": "succession-letter.md",
+          "wordCount": 537
+        }
+      ]
+    },
+    {
+      "id": "message-to-contributors",
+      "title": "A Message to Every Contributor",
+      "number": 7,
+      "category": "Participation",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "everyone-is-part-of-history",
+        "commitment-to-free-access",
+        "responsible-public-distribution",
+        "right-to-remember"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "cc8f402b258826e981d3c7fa31fe25dc7a36b7663d9f4f5b2a9538795b3ec94d",
+          "filename": "message-to-contributors.md"
+        }
+      ],
+      "sha256": "cc8f402b258826e981d3c7fa31fe25dc7a36b7663d9f4f5b2a9538795b3ec94d",
+      "filename": "message-to-contributors.md",
+      "wordCount": 313,
+      "editions": [
+        {
+          "id": "message-to-contributors",
+          "title": "A Message to Every Contributor",
+          "number": 7,
+          "category": "Participation",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "everyone-is-part-of-history",
+            "commitment-to-free-access",
+            "responsible-public-distribution",
+            "right-to-remember"
+          ],
+          "sha256": "cc8f402b258826e981d3c7fa31fe25dc7a36b7663d9f4f5b2a9538795b3ec94d",
+          "filename": "message-to-contributors.md",
+          "wordCount": 313
+        }
+      ]
+    },
+    {
+      "id": "invitation-to-preservation-institutions",
+      "title": "An Invitation to Preservation Institutions",
+      "number": 8,
+      "category": "Institutional correspondence",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "open-letter-to-governments",
+        "invitation-to-researchers",
+        "archive-is-not-its-host",
+        "succession-letter"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "d2006c088ec221ff4962f250330cd89f74e1ac0485a9ae9fca9ef2a8834256e8",
+          "filename": "invitation-to-preservation-institutions.md"
+        }
+      ],
+      "sha256": "d2006c088ec221ff4962f250330cd89f74e1ac0485a9ae9fca9ef2a8834256e8",
+      "filename": "invitation-to-preservation-institutions.md",
+      "wordCount": 370,
+      "editions": [
+        {
+          "id": "invitation-to-preservation-institutions",
+          "title": "An Invitation to Preservation Institutions",
+          "number": 8,
+          "category": "Institutional correspondence",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "open-letter-to-governments",
+            "invitation-to-researchers",
+            "archive-is-not-its-host",
+            "succession-letter"
+          ],
+          "sha256": "d2006c088ec221ff4962f250330cd89f74e1ac0485a9ae9fca9ef2a8834256e8",
+          "filename": "invitation-to-preservation-institutions.md",
+          "wordCount": 370
+        }
+      ]
+    },
+    {
+      "id": "invitation-to-researchers",
+      "title": "An Invitation to Researchers and Historians",
+      "number": 9,
+      "category": "Research and education",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "everyone-is-part-of-history",
+        "right-to-remember",
+        "classified-records-and-public-interest",
+        "invitation-to-preservation-institutions"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "feed3e9004034bf1a82f474669f484527ac6e51bf763dfd258c6f02240050d95",
+          "filename": "invitation-to-researchers.md"
+        }
+      ],
+      "sha256": "feed3e9004034bf1a82f474669f484527ac6e51bf763dfd258c6f02240050d95",
+      "filename": "invitation-to-researchers.md",
+      "wordCount": 376,
+      "editions": [
+        {
+          "id": "invitation-to-researchers",
+          "title": "An Invitation to Researchers and Historians",
+          "number": 9,
+          "category": "Research and education",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "everyone-is-part-of-history",
+            "right-to-remember",
+            "classified-records-and-public-interest",
+            "invitation-to-preservation-institutions"
+          ],
+          "sha256": "feed3e9004034bf1a82f474669f484527ac6e51bf763dfd258c6f02240050d95",
+          "filename": "invitation-to-researchers.md",
+          "wordCount": 376
+        }
+      ]
+    },
+    {
+      "id": "commitment-to-free-access",
+      "title": "A Commitment to Free Access",
+      "number": 10,
+      "category": "Public access",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "preservation-charter",
+        "archive-is-not-its-host",
+        "succession-letter",
+        "responsible-public-distribution"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "f99f6cc71a1fd77a0b6cdd92fcc54df1dc171f936bfbe1ca0a3a3431e585c689",
+          "filename": "commitment-to-free-access.md"
+        }
+      ],
+      "sha256": "f99f6cc71a1fd77a0b6cdd92fcc54df1dc171f936bfbe1ca0a3a3431e585c689",
+      "filename": "commitment-to-free-access.md",
+      "wordCount": 346,
+      "editions": [
+        {
+          "id": "commitment-to-free-access",
+          "title": "A Commitment to Free Access",
+          "number": 10,
+          "category": "Public access",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "preservation-charter",
+            "archive-is-not-its-host",
+            "succession-letter",
+            "responsible-public-distribution"
+          ],
+          "sha256": "f99f6cc71a1fd77a0b6cdd92fcc54df1dc171f936bfbe1ca0a3a3431e585c689",
+          "filename": "commitment-to-free-access.md",
+          "wordCount": 346
+        }
+      ]
+    },
+    {
+      "id": "preservation-charter",
+      "title": "The Human Archive Preservation Charter",
+      "number": 11,
+      "category": "Governance and continuity",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "founding-record",
+        "succession-letter",
+        "commitment-to-free-access",
+        "responsible-public-distribution",
+        "archive-is-not-its-host"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "f63f672a18bffeab5a6b29cb0d2fc8d4f26e247dbac0855a076bd1996f7be5e4",
+          "filename": "preservation-charter.md"
+        }
+      ],
+      "sha256": "f63f672a18bffeab5a6b29cb0d2fc8d4f26e247dbac0855a076bd1996f7be5e4",
+      "filename": "preservation-charter.md",
+      "wordCount": 580,
+      "editions": [
+        {
+          "id": "preservation-charter",
+          "title": "The Human Archive Preservation Charter",
+          "number": 11,
+          "category": "Governance and continuity",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "founding-record",
+            "succession-letter",
+            "commitment-to-free-access",
+            "responsible-public-distribution",
+            "archive-is-not-its-host"
+          ],
+          "sha256": "f63f672a18bffeab5a6b29cb0d2fc8d4f26e247dbac0855a076bd1996f7be5e4",
+          "filename": "preservation-charter.md",
+          "wordCount": 580
+        }
+      ]
+    },
+    {
+      "id": "archive-is-not-its-host",
+      "title": "The Archive Is Not Its Host",
+      "number": 12,
+      "category": "Technical continuity",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "succession-letter",
+        "if-the-archive-fails",
+        "digital-preservation-independence",
+        "preservation-charter"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "7997160236f476729765bf2389f2260ac793dda5ab67f5b1577a397c622a1128",
+          "filename": "archive-is-not-its-host.md"
+        }
+      ],
+      "sha256": "7997160236f476729765bf2389f2260ac793dda5ab67f5b1577a397c622a1128",
+      "filename": "archive-is-not-its-host.md",
+      "wordCount": 395,
+      "editions": [
+        {
+          "id": "archive-is-not-its-host",
+          "title": "The Archive Is Not Its Host",
+          "number": 12,
+          "category": "Technical continuity",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "succession-letter",
+            "if-the-archive-fails",
+            "digital-preservation-independence",
+            "preservation-charter"
+          ],
+          "sha256": "7997160236f476729765bf2389f2260ac793dda5ab67f5b1577a397c622a1128",
+          "filename": "archive-is-not-its-host.md",
+          "wordCount": 395
+        }
+      ]
+    },
+    {
+      "id": "responsible-public-distribution",
+      "title": "Preservation, Responsibility and the Limits of Public Distribution",
+      "number": 13,
+      "category": "Rights, privacy and safety",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "classified-records-and-public-interest",
+        "right-to-remember",
+        "commitment-to-free-access",
+        "message-to-contributors"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "ebc8188d29edb4f2e371ebbbaca8db23a82b751608bfcb04279f27cf77e13901",
+          "filename": "responsible-public-distribution.md"
+        }
+      ],
+      "sha256": "ebc8188d29edb4f2e371ebbbaca8db23a82b751608bfcb04279f27cf77e13901",
+      "filename": "responsible-public-distribution.md",
+      "wordCount": 480,
+      "editions": [
+        {
+          "id": "responsible-public-distribution",
+          "title": "Preservation, Responsibility and the Limits of Public Distribution",
+          "number": 13,
+          "category": "Rights, privacy and safety",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "classified-records-and-public-interest",
+            "right-to-remember",
+            "commitment-to-free-access",
+            "message-to-contributors"
+          ],
+          "sha256": "ebc8188d29edb4f2e371ebbbaca8db23a82b751608bfcb04279f27cf77e13901",
+          "filename": "responsible-public-distribution.md",
+          "wordCount": 480
+        }
+      ]
+    },
+    {
+      "id": "open-invitation-to-criticism",
+      "title": "An Open Invitation to Criticism",
+      "number": 14,
+      "category": "Accountability",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "preservation-charter",
+        "succession-letter",
+        "right-to-remember",
+        "founding-record"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "9d7a4d7841851193ab3a5d6f629a30a062d51b1699e6906b6ae7a643d37c1126",
+          "filename": "open-invitation-to-criticism.md"
+        }
+      ],
+      "sha256": "9d7a4d7841851193ab3a5d6f629a30a062d51b1699e6906b6ae7a643d37c1126",
+      "filename": "open-invitation-to-criticism.md",
+      "wordCount": 328,
+      "editions": [
+        {
+          "id": "open-invitation-to-criticism",
+          "title": "An Open Invitation to Criticism",
+          "number": 14,
+          "category": "Accountability",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "preservation-charter",
+            "succession-letter",
+            "right-to-remember",
+            "founding-record"
+          ],
+          "sha256": "9d7a4d7841851193ab3a5d6f629a30a062d51b1699e6906b6ae7a643d37c1126",
+          "filename": "open-invitation-to-criticism.md",
+          "wordCount": 328
+        }
+      ]
+    },
+    {
+      "id": "if-the-archive-fails",
+      "title": "If the Archive Fails",
+      "number": 15,
+      "category": "Recovery and continuity",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "succession-letter",
+        "archive-is-not-its-host",
+        "digital-preservation-independence",
+        "preservation-charter"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "2b60408a18a1eac72c4f1d062001c983fd95279d8d50f1817e25ea2f52ac4ca5",
+          "filename": "if-the-archive-fails.md"
+        }
+      ],
+      "sha256": "2b60408a18a1eac72c4f1d062001c983fd95279d8d50f1817e25ea2f52ac4ca5",
+      "filename": "if-the-archive-fails.md",
+      "wordCount": 693,
+      "editions": [
+        {
+          "id": "if-the-archive-fails",
+          "title": "If the Archive Fails",
+          "number": 15,
+          "category": "Recovery and continuity",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "succession-letter",
+            "archive-is-not-its-host",
+            "digital-preservation-independence",
+            "preservation-charter"
+          ],
+          "sha256": "2b60408a18a1eac72c4f1d062001c983fd95279d8d50f1817e25ea2f52ac4ca5",
+          "filename": "if-the-archive-fails.md",
+          "wordCount": 693
+        }
+      ]
+    },
+    {
+      "id": "next-generation-archivists",
+      "title": "To the Next Generation of Archivists",
+      "number": 16,
+      "category": "Future generations",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "message-to-the-future",
+        "succession-letter",
+        "archive-is-not-its-host",
+        "preservation-charter"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "6b0b0878a6591f9216bd7ae9faac0d617510586d8cdd6cc7883b39807dc3d406",
+          "filename": "next-generation-archivists.md"
+        }
+      ],
+      "sha256": "6b0b0878a6591f9216bd7ae9faac0d617510586d8cdd6cc7883b39807dc3d406",
+      "filename": "next-generation-archivists.md",
+      "wordCount": 358,
+      "editions": [
+        {
+          "id": "next-generation-archivists",
+          "title": "To the Next Generation of Archivists",
+          "number": 16,
+          "category": "Future generations",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "message-to-the-future",
+            "succession-letter",
+            "archive-is-not-its-host",
+            "preservation-charter"
+          ],
+          "sha256": "6b0b0878a6591f9216bd7ae9faac0d617510586d8cdd6cc7883b39807dc3d406",
+          "filename": "next-generation-archivists.md",
+          "wordCount": 358
+        }
+      ]
+    },
+    {
+      "id": "creator-is-temporary",
+      "title": "The Creator Is Temporary. The Mission Must Continue.",
+      "number": 17,
+      "category": "Governance and continuity",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "succession-letter",
+        "founding-record",
+        "message-to-the-future",
+        "if-the-archive-fails"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "44698d2de8e01592aeee7d41930aae5adef02ee7cfe9d144511deb1fc38bfa30",
+          "filename": "creator-is-temporary.md"
+        }
+      ],
+      "sha256": "44698d2de8e01592aeee7d41930aae5adef02ee7cfe9d144511deb1fc38bfa30",
+      "filename": "creator-is-temporary.md",
+      "wordCount": 386,
+      "editions": [
+        {
+          "id": "creator-is-temporary",
+          "title": "The Creator Is Temporary. The Mission Must Continue.",
+          "number": 17,
+          "category": "Governance and continuity",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "succession-letter",
+            "founding-record",
+            "message-to-the-future",
+            "if-the-archive-fails"
+          ],
+          "sha256": "44698d2de8e01592aeee7d41930aae5adef02ee7cfe9d144511deb1fc38bfa30",
+          "filename": "creator-is-temporary.md",
+          "wordCount": 386
+        }
+      ]
+    },
+    {
+      "id": "future-governments",
+      "title": "To the Governments That Will Come After Us",
+      "number": 18,
+      "category": "Institutional correspondence",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "right-to-remember",
+        "open-letter-to-governments",
+        "classified-records-and-public-interest",
+        "digital-preservation-independence"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "a0be02631fd76940bc96999868b68438b4517fd35711d87116fd1dc0664a5578",
+          "filename": "future-governments.md"
+        }
+      ],
+      "sha256": "a0be02631fd76940bc96999868b68438b4517fd35711d87116fd1dc0664a5578",
+      "filename": "future-governments.md",
+      "wordCount": 388,
+      "editions": [
+        {
+          "id": "future-governments",
+          "title": "To the Governments That Will Come After Us",
+          "number": 18,
+          "category": "Institutional correspondence",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "right-to-remember",
+            "open-letter-to-governments",
+            "classified-records-and-public-interest",
+            "digital-preservation-independence"
+          ],
+          "sha256": "a0be02631fd76940bc96999868b68438b4517fd35711d87116fd1dc0664a5578",
+          "filename": "future-governments.md",
+          "wordCount": 388
+        }
+      ]
+    },
+    {
+      "id": "everyone-is-part-of-history",
+      "title": "Everyone Is Part of History",
+      "number": 19,
+      "category": "Public memory",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "founding-record",
+        "message-to-contributors",
+        "invitation-to-researchers",
+        "message-to-the-future"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "732f5501eeb74be6d21ac61ad40f22d45d83b33d86065e4f7c362d117f863b80",
+          "filename": "everyone-is-part-of-history.md"
+        }
+      ],
+      "sha256": "732f5501eeb74be6d21ac61ad40f22d45d83b33d86065e4f7c362d117f863b80",
+      "filename": "everyone-is-part-of-history.md",
+      "wordCount": 372,
+      "editions": [
+        {
+          "id": "everyone-is-part-of-history",
+          "title": "Everyone Is Part of History",
+          "number": 19,
+          "category": "Public memory",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "founding-record",
+            "message-to-contributors",
+            "invitation-to-researchers",
+            "message-to-the-future"
+          ],
+          "sha256": "732f5501eeb74be6d21ac61ad40f22d45d83b33d86065e4f7c362d117f863b80",
+          "filename": "everyone-is-part-of-history.md",
+          "wordCount": 372
+        }
+      ]
+    },
+    {
+      "id": "digital-preservation-independence",
+      "title": "A Declaration of Digital Preservation Independence",
+      "number": 20,
+      "category": "Governance and continuity",
+      "published": "2026-12-20",
+      "revised": "2026-12-20",
+      "version": "1.0",
+      "author": "The Human Archive project; no individual author is named in this edition",
+      "language": "en",
+      "related": [
+        "founding-record",
+        "archive-is-not-its-host",
+        "preservation-charter",
+        "succession-letter",
+        "if-the-archive-fails"
+      ],
+      "revisionHistory": [
+        {
+          "version": "1.0",
+          "date": "2026-12-20",
+          "note": "First public edition",
+          "sha256": "cf06be870b9e038466d414930a78cabd1617d4bbd225240e76ab93294eb73098",
+          "filename": "digital-preservation-independence.md"
+        }
+      ],
+      "sha256": "cf06be870b9e038466d414930a78cabd1617d4bbd225240e76ab93294eb73098",
+      "filename": "digital-preservation-independence.md",
+      "wordCount": 407,
+      "editions": [
+        {
+          "id": "digital-preservation-independence",
+          "title": "A Declaration of Digital Preservation Independence",
+          "number": 20,
+          "category": "Governance and continuity",
+          "published": "2026-12-20",
+          "revised": "2026-12-20",
+          "version": "1.0",
+          "author": "The Human Archive project; no individual author is named in this edition",
+          "language": "en",
+          "related": [
+            "founding-record",
+            "archive-is-not-its-host",
+            "preservation-charter",
+            "succession-letter",
+            "if-the-archive-fails"
+          ],
+          "sha256": "cf06be870b9e038466d414930a78cabd1617d4bbd225240e76ab93294eb73098",
+          "filename": "digital-preservation-independence.md",
+          "wordCount": 407
+        }
+      ]
+    }
+  ]
+}

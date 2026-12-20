@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {"id":"documents","label":"Documents","extensions":[".pdf",".txt",".md",".doc",".docx",".rtf",".odt",".ppt",".pptx",".xls",".xlsx",".xml"]},
+    {"id":"images","label":"Images","extensions":[".jpg",".jpeg",".png",".gif",".webp",".avif",".bmp",".tif",".tiff",".ico",".heic",".heif"]},
+    {"id":"videos","label":"Videos","extensions":[".mp4",".webm",".mov",".mkv",".avi",".mpeg",".mpg",".m4v",".3gp"]},
+    {"id":"audio","label":"Audio","extensions":[".mp3",".wav",".flac",".ogg",".opus",".aac",".m4a",".aiff",".mid",".midi"]},
+    {"id":"datasets","label":"Datasets","extensions":[".csv",".tsv",".json",".parquet",".arrow",".feather",".jsonl",".ndjson",".sqlite",".db",".h5",".hdf5",".nc",".sav",".dta"]},
+    {"id":"software","label":"Software and source code","extensions":[".js",".mjs",".cjs",".css",".html",".htm",".yaml",".yml",".toml",".ts",".tsx",".jsx",".py",".c",".cpp",".h",".hpp",".rs",".zig",".java",".go",".php",".sql",".sh",".ps1",".wasm",".exe",".dll",".so",".dylib",".apk",".deb",".rpm"]},
+    {"id":"research","label":"Research","extensions":[]},
+    {"id":"historical-records","label":"Historical records","extensions":[]},
+    {"id":"everyday-knowledge","label":"Everyday knowledge","extensions":[]},
+    {"id":"scientific-knowledge","label":"Scientific knowledge","extensions":[]},
+    {"id":"medical-history","label":"Medical history","extensions":[]},
+    {"id":"mathematical-knowledge","label":"Mathematical knowledge","extensions":[]},
+    {"id":"languages","label":"Languages","extensions":[]},
+    {"id":"cultural-heritage","label":"Cultural heritage","extensions":[]},
+    {"id":"other","label":"Other","extensions":[]}
+  ]
+}
