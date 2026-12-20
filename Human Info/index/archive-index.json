@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:04:24.830Z",
+  "updatedAt": "2026-12-20T18:03:26.651Z",
   "items": [
     {
       "id": "HA-2026-000002",
@@ -75,6 +75,43 @@
       "metadataPath": "Human Info/other/HA-2026-000004.metadata.json",
       "storageBackend": "github",
       "storedAt": "2026-12-20T15:04:24.412Z"
+    },
+    {
+      "id": "HA-2026-000005",
+      "archiveId": "HA-2026-000005",
+      "filename": "bloxd.png",
+      "originalFilename": "bloxd.png",
+      "extension": ".png",
+      "mimeType": "image/png",
+      "fileSize": 349156,
+      "sha256": "2674cf27602903658c1f0d2e9f09b1592814e3baceb3ed0e5e10586f83203f10",
+      "uploadedAt": "2026-12-20T18:03:25.908Z",
+      "uploadTimestamp": "2026-12-20T18:03:25.908Z",
+      "title": "An Picture From Bloxd Bedwars",
+      "description": "",
+      "creator": "",
+      "source": "",
+      "originalSource": "",
+      "copyrightOwner": "",
+      "location": "",
+      "year": "",
+      "historicalContext": "",
+      "license": "Public domain",
+      "attribution": "",
+      "tags": "",
+      "category": "image",
+      "archiveCategory": "images",
+      "storageCategory": "images",
+      "previewAvailable": true,
+      "previewAvailability": true,
+      "publicAccess": true,
+      "uploaderRole": "Anonymous website contributor; uploader identity is not collected.",
+      "preservationStatus": "stored",
+      "rightsDeclaration": "Uploader confirms they have the rights or authority to submit this item; no independent legal determination is implied.",
+      "storedPath": "Human Info/images/HA-2026-000005.png",
+      "metadataPath": "Human Info/images/HA-2026-000005.metadata.json",
+      "storageBackend": "github",
+      "storedAt": "2026-12-20T18:03:26.349Z"
     }
   ]
 }
